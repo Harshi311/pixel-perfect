@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Generate Report</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            background: url('background.jpg') no-repeat center center fixed; /* Background image settings */
+            background-size: cover; /* Cover the entire viewport */
+        }
+        header {
+            background-color: rgba(51, 51, 51, 0.8); /* Semi-transparent background for better text visibility */
+            color: white;
+            padding: 1rem;
+            text-align: center;
+        }
+        .button-container {
+            text-align: center;
+            margin: 2rem;
+        }
+        .button {
+            padding: 1rem 2rem;
+            margin: 0.5rem;
+            background-color: #007BFF;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            text-decoration: none;
+            font-size: 1rem;
+            display: inline-block;
+        }
+        .button:hover {
+            background-color: #0056b3;
+        }
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 1rem;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Generate Report</h1>
+    </header>
+    <main>
+        <div class="button-container">
+            <a href="employees_data.pdf" target="_blank" class="button">Employees Data</a>
+            <a href="managers_data.pdf" target="_blank" class="button">Managers Data</a>
+            <a href="mine_data.pdf" target="_blank" class="button">Mine Data</a>
+        </div>
+    </main>
+    <footer>
+        <p>&copy; 2024 Coal Mine Management System</p>
+    </footer>
+</body>
+</html>

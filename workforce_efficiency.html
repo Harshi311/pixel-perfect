@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Workforce Efficiency</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            background: url('track.jpg') no-repeat center center fixed; /* Background image settings */
+            background-size: cover; /* Cover the entire viewport */
+        }
+        header {
+            background-color: rgba(51, 51, 51, 0.8); /* Semi-transparent background for better text visibility */
+            color: white;
+            padding: 0.2rem;
+            text-align: center;
+        }
+        .icon-list {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 2rem;
+            padding: 2rem;
+        }
+        .icon-item {
+            text-align: center;
+            background: white;
+            padding: 1rem;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            width: 150px;
+            transition: transform 0.3s ease;
+        }
+        .icon-item:hover {
+            transform: scale(1.05);
+        }
+        .icon-item img {
+            max-width: 100px;
+            height: auto;
+        }
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 1rem;
+        }
+        .tab-container {
+            margin: 2rem;
+        }
+        .tab {
+            padding: 1rem;
+            margin: 0.5rem;
+            background: #fff;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            display: inline-block;
+            width: 300px;
+        }
+        .tab h2 {
+            margin-top: 0;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Workforce Efficiency Metrics</h1>
+    </header>
+    <main>
+        <div class="icon-list">
+            <div class="icon-item">
+                <a href="labour_productivity.pdf" target="_blank">
+                    <img src="labour_productivity.png" alt="Labour Productivity">
+                    <p>Labour Productivity</p>
+                </a>
+            </div>
+            <div class="icon-item">
+                <a href="time_utilization.pdf" target="_blank">
+                    <img src="time_utilization.png" alt="Time Utilization">
+                    <p>Time Utilization</p>
+                </a>
+            </div>
+            <div class="icon-item">
+                <a href="task_efficiency.pdf" target="_blank">
+                    <img src="task_efficiency.png" alt="Task Efficiency">
+                    <p>Task Efficiency</p>
+                </a>
+            </div>
+            <div class="icon-item">
+                <a href="worker_skills.pdf" target="_blank">
+                    <img src="worker_skills.png" alt="Worker Skills">
+                    <p>Worker Skills</p>
+                </a>
+            </div>
+        </div>
+        <div class="tab-container">
+            <div class="tab">
+                <h2>Manager Skills</h2>
+                <a href="manager_skills.pdf" target="_blank">View PDF</a>
+            </div>
+            <div class="tab">
+                <h2>Assistant Skills</h2>
+                <a href="assistant_skills.pdf" target="_blank">View PDF</a>
+            </div>
+            <div class="tab">
+                <h2>Worker Measures</h2>
+                <a href="worker_measures.pdf" target="_blank">View PDF</a>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <p>&copy; 2024 Coal Mine Management System</p>
+    </footer>
+</body>
+</html>

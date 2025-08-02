@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Performance Metrics</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        /* Additional styles for the performance page */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            background: url('performance.jpg') no-repeat center center fixed; /* Background image settings */
+            background-size: cover; /* Cover the entire viewport */
+        }
+        header {
+            background-color: rgba(51, 51, 51, 0.8); /* Semi-transparent background for better text visibility */
+            color: white;
+            padding: 1rem;
+            text-align: center;
+        }
+        .icon-list {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 2rem;
+            padding: 2rem;
+        }
+        .icon-item {
+            text-align: center;
+            background: white;
+            padding: 1rem;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            width: 150px;
+            transition: transform 0.3s ease;
+        }
+        .icon-item:hover {
+            transform: scale(1.05);
+        }
+        .icon-item img {
+            max-width: 100px;
+            height: auto;
+        }
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 1rem;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Performance Metrics</h1>
+    </header>
+    <main>
+        <div class="icon-list">
+            <div class="icon-item">
+                <a href="total_turnover_of_coal.pdf" target="_blank">
+                    <img src="turnover.png" alt="Total Turnover of Coal">
+                    <p>Total Turnover of Coal</p>
+                </a>
+            </div>
+            <div class="icon-item">
+                <a href="total_turnover_of_coal.pdf" target="_blank">
+                    <img src="turnover.png" alt="Per Day Turnover">
+                    <p>Per Day Turnover</p>
+                </a>
+            </div>
+            <div class="icon-item">
+                <a href="Environment_impact.pdf" target="_blank">
+                    <img src="turnover.png" alt="Environmental Impact">
+                    <p>Environmental Impact</p>
+                </a>
+            </div>
+            <div class="icon-item">
+                <a href="efficiency_of_coal.pdf" target="_blank">
+                    <img src="turnover.png" alt="Efficiency of Coal">
+                    <p>Efficiency of Coal</p>
+                </a>
+            </div>
+            <div class="icon-item">
+                <a href="Market_Performance.pdf" target="_blank">
+                    <img src="turnover.png" alt="Market Performance">
+                    <p>Market Performance</p>
+                </a>
+            </div>
+            <div class="icon-item">
+                <a href="Social_Impact.pdf" target="_blank">
+                    <img src="turnover.png" alt="Social Impact">
+                    <p>Social Impact</p>
+                </a>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <p>&copy; 2024 Coal Mine Management System</p>
+    </footer>
+</body>
+</html>

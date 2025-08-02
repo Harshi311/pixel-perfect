@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coal Mine Management Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Coal Mine Management Dashboard</h1>
+        <nav>
+            <ul>
+                <li><a href="#dashboard">Dashboard</a></li>
+                <li><a href="#safety">Safety</a></li>
+                <li><a href="#productivity">Productivity</a></li>
+                <li><a href="#reports">Reports</a></li>
+            </ul>
+        </nav>
+        <div class="auth-buttons">
+            <a href="login.html">
+                <button>Login</button>
+            </a>
+            <a href="signup.html">
+                <button>Sign Up</button>
+            </a>
+        </div>
+    </header>
+    <main>
+        <section id="dashboard">
+            <h2>Dashboard</h2>
+            <div id="stats">
+                <div class="stat">
+                    <h3>Current Production</h3>
+                    <p id="production">1000 tons</p>
+                    <label for="productionInput">Update Production:</label>
+                    <input type="number" id="productionInput" placeholder="Enter production value">
+                    <button id="updateProduction">Update</button>
+                </div>
+                <div class="stat">
+                    <h3>Active Incidents</h3>
+                    <p id="incidents">2</p>
+                    <label for="incidentsInput">Update Incidents:</label>
+                    <input type="number" id="incidentsInput" placeholder="Enter number of incidents">
+                    <button id="updateIncidents">Update</button>
+                </div>
+            </div>
+        </section>
+        <section id="safety">
+            <h2>Safety Management</h2>
+            <button id="reportIncident">Report Incident</button>
+            <div id="incidentForm" style="display: none;">
+                <h3>Report an Incident</h3>
+                <textarea id="incidentDescription" rows="4" cols="50" placeholder="Describe the incident here..."></textarea>
+                <br>
+                <button id="submitIncident">Submit Report</button>
+                <button id="cancelReport">Cancel</button>
+            </div>
+            <h3>Safety Items</h3>
+            <ul id="safetyList">
+                <li><a href="manufacturer_safety.pdf" target="_blank">Manufacturer Safety</a></li>
+                <li><a href="testing.pdf" target="_blank">Testing</a></li>
+                <li><a href="rope_safety.pdf" target="_blank">Rope Safety</a></li>
+                <li><a href="general_requirements.pdf" target="_blank">General Requirements</a></li>
+                <li><a href="owner_responsibilities.pdf" target="_blank">Responsibilities of Owner Regarding Safety</a></li>
+            </ul>
+        </section>
+        <section id="productivity">
+            <h2>Productivity Management</h2>
+            <button id="viewPerformance"><a href="performance.html">View Performance</a></button>
+            <button id="viewEquipment"><a href="equipment-status.html">View Equipment Status</a></button>
+            <button id="trackWorkforce"><a href="workforce_efficiency.html">Track Workforce Efficiency</a></button>
+        </section>
+        <section id="reports">
+            <h2>Reports</h2>
+            <button id="generateReport"><a href="generate_report.html">Generate Report</a></button>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2024 Coal Mine Management System</p>
+    </footer>
+    <script src="scripts.js"></script>
+</body>
+</html>
